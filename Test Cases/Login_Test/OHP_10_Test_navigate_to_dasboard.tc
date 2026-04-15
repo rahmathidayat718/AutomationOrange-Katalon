@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>OHP_10_Test_navigate_to_dasboard</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e6bdee69-7235-4b9a-b3a2-d2e3fefbef7f</testCaseGuid>
+</TestCaseEntity>

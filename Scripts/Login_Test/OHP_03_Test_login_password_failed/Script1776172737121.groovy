@@ -10,8 +10,8 @@ import com.kms.katalon.core.model.FailureHandling as FailureHandling
 import com.kms.katalon.core.testcase.TestCase as TestCase
 import com.kms.katalon.core.testdata.TestData as TestData
 import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
-import com.kms.katalon.core.testobject.TestObject
-import com.kms.katalon.core.util.KeywordUtil
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.util.KeywordUtil as KeywordUtil
 import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
 import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
@@ -19,7 +19,9 @@ import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
 def testData = findTestData('Data Files/testData')
+
 def username = testData.getObjectValue('Username', 2)
+
 def password = testData.getObjectValue('Password', 2)
 
 WebUI.openBrowser('')
@@ -28,15 +30,15 @@ WebUI.navigateToUrl('https://opensource-demo.orangehrmlive.com/web/index.php/aut
 
 WebUI.maximizeWindow()
 
-WebUI.verifyElementText(findTestObject('Object Repository/Page_Login/verifyTextLogin'), 'Login')
+WebUI.verifyElementText(findTestObject('Object Repository/Login_Page/verifyTextLogin'), 'Login')
 
-WebUI.setText(findTestObject('Object Repository/Page_Login/input_Username_username'), username)
+WebUI.setText(findTestObject('Object Repository/Login_Page/input_Username_username'), username)
 
-WebUI.setText(findTestObject('Object Repository/Page_Login/input_Password_password'), password)
+WebUI.setText(findTestObject('Object Repository/Login_Page/input_Password_password'), password)
 
-WebUI.click(findTestObject('Object Repository/Page_Login/button_Login'))
+WebUI.click(findTestObject('Object Repository/Login_Page/button_Login'))
 
-WebUI.verifyElementText(findTestObject('Object Repository/Page_Login/Invalid credentials'), 'Invalid credentials')
+WebUI.verifyElementText(findTestObject('Object Repository/Login_Page/Invalid credentials'), 'Invalid credentials')
 
 WebUI.takeScreenshot()
 

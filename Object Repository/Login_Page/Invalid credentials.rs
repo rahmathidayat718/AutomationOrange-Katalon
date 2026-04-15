@@ -6,12 +6,12 @@
    <elementGuidId>1d5d96f8-02b1-4612-bc02-cb5ebd06be8b</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//div[@id='app']/div/div/div/div/div[2]/div[2]/div/div/div/p</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>p.oxd-text.oxd-text--p.oxd-alert-content-text</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='app']/div/div/div/div/div[2]/div[2]/div/div/div/p</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>p</value>
-      <webElementGuid>0ebd2f55-38a0-41d6-83c5-286d808045fa</webElementGuid>
+      <webElementGuid>e9197636-6748-4a04-a664-e7de99321cee</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>oxd-text oxd-text--p oxd-alert-content-text</value>
-      <webElementGuid>61df10f6-ef70-4ab1-b620-4df6f74a19e6</webElementGuid>
+      <webElementGuid>12b0ba3a-9c87-4a06-a60c-4813739de6ae</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Invalid credentials</value>
-      <webElementGuid>a8eb1a2b-2fa6-4cb2-a912-1afc36d43ab0</webElementGuid>
+      <webElementGuid>8d46a1cb-1c62-4048-9d6d-dbb30aadbd10</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +47,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;app&quot;)/div[@class=&quot;orangehrm-login-layout&quot;]/div[@class=&quot;orangehrm-login-layout-blob&quot;]/div[@class=&quot;orangehrm-login-container&quot;]/div[@class=&quot;orangehrm-login-slot-wrapper&quot;]/div[@class=&quot;orangehrm-login-slot&quot;]/div[@class=&quot;orangehrm-login-form&quot;]/div[@class=&quot;orangehrm-login-error&quot;]/div[@class=&quot;oxd-alert oxd-alert--error&quot;]/div[@class=&quot;oxd-alert-content oxd-alert-content--error&quot;]/p[@class=&quot;oxd-text oxd-text--p oxd-alert-content-text&quot;]</value>
-      <webElementGuid>3b727acd-6946-45c5-b193-3446dc033b7d</webElementGuid>
+      <webElementGuid>d34926b0-de57-4cc6-8860-72827ef6ee20</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -55,7 +55,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='app']/div/div/div/div/div[2]/div[2]/div/div/div/p</value>
-      <webElementGuid>038ce1a0-e4d7-4c00-846a-200a64b718a7</webElementGuid>
+      <webElementGuid>7e7fa012-0163-4688-993d-239c1725fb3c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,7 +63,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Username'])[1]/preceding::p[3]</value>
-      <webElementGuid>6cb0165c-46a1-4980-822c-c50fa2e0a646</webElementGuid>
+      <webElementGuid>38a43deb-bc1d-4512-b8b8-0df842d302e0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Password'])[1]/preceding::p[3]</value>
-      <webElementGuid>c58086ac-23cc-4ded-b036-0890b2e3d3b7</webElementGuid>
+      <webElementGuid>379a56d7-d974-4593-9af2-f9a8ddd22d3c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Invalid credentials']/parent::*</value>
-      <webElementGuid>28994f87-24f3-43a5-b8a4-35020dd78c6e</webElementGuid>
+      <webElementGuid>974646f8-debb-413e-af5f-eb471e53dcc9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//p</value>
-      <webElementGuid>58c00f31-cb70-412b-b789-b29d364a4c62</webElementGuid>
+      <webElementGuid>9bf2610d-692a-4457-abc6-7ef5304a9bb7</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,6 +95,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//p[(text() = 'Invalid credentials' or . = 'Invalid credentials')]</value>
-      <webElementGuid>1f69eeed-6ab0-4a00-a641-bb5c76ef8524</webElementGuid>
+      <webElementGuid>0a959503-e349-4ef1-ba83-9c8f801096fb</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

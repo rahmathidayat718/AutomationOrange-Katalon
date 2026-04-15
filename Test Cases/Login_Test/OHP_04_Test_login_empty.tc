@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description></description>
-   <name>Test_Login_Successfull</name>
+   <name>OHP_04_Test_login_empty</name>
    <tag></tag>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>7bef31a7-5760-4ea4-8c9c-88f561b83759</testCaseGuid>
+   <testCaseGuid>19e4d51b-dca0-40ff-99ab-ddb8feef94a5</testCaseGuid>
 </TestCaseEntity>
